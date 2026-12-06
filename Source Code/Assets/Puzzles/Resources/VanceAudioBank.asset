@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0829dcd9f2bdaca1a0d3f8b8d7e381b9, type: 3}
+  m_Name: VanceAudioBank
+  m_EditorClassIdentifier: 
+  menuMusic: {fileID: 8300000, guid: e07e30f6725b31a45a18e05602a5a0aa, type: 3}
+  gameMusic: {fileID: 8300000, guid: ebc3d4d94d0997748873bafdc2519b64, type: 3}
+  basementMusic: {fileID: 8300000, guid: 41f83dce27c225a4995664dd934349a2, type: 3}
+  atticMusic: {fileID: 8300000, guid: 41f83dce27c225a4995664dd934349a2, type: 3}
+  extraMusic: []
+  click: {fileID: 8300000, guid: 51c1992f26fa0e44492c0b98b0e4219a, type: 3}
+  pickup: {fileID: 8300000, guid: b450ba863289a664c95ccff73a2b680d, type: 3}
+  unlock: {fileID: 0}
+  locked: {fileID: 0}
+  wrong: {fileID: 0}
+  success: {fileID: 8300000, guid: 6b7403c230e858d4380a36f1c6cd1d0f, type: 3}
+  doorOpen: {fileID: 8300000, guid: 39c58f77383fb3c4aa5b2afc5ee21ae2, type: 3}
+  doorClose: {fileID: 8300000, guid: 8bd93acb1d0033d49901d080581ff5c6, type: 3}
+  doorLocked: {fileID: 0}
+  walkLoop: {fileID: 8300000, guid: c87d5aaa4a1484147b9039ed4d0d0424, type: 3}
+  footsteps: []
+  crouchDown: {fileID: 8300000, guid: c398923d1cdef1644bdefd389947c30e, type: 3}
+  crouchUp: {fileID: 8300000, guid: c398923d1cdef1644bdefd389947c30e, type: 3}
+  land: {fileID: 0}
+  radioStatic: {fileID: 8300000, guid: 037b12e653679034c870dbb06500b30b, type: 3}
+  radioSignal: {fileID: 8300000, guid: bb3e907e9bf34c5458e2e4d0667d1b11, type: 3}
+  radioSolved: {fileID: 0}
+  ambience: {fileID: 0}
+  ambienceVolume: 0.35

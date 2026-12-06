@@ -1,0 +1,50 @@
+# ============================================================
+# Vance: Pieces From the Past
+# Project Unity berada di folder "Source Code".
+# ============================================================
+
+# Folder yang dibuat ulang otomatis oleh Unity (tidak perlu diunggah)
+/Source Code/[Ll]ibrary/
+/Source Code/[Tt]emp/
+/Source Code/[Oo]bj/
+/Source Code/[Bb]uild/
+/Source Code/[Bb]uilds/
+/Source Code/[Ll]ogs/
+/Source Code/[Uu]ser[Ss]ettings/
+/Source Code/[Mm]emoryCaptures/
+/Source Code/[Rr]ecordings/
+/Source Code/Assets/Plugins/Editor/JetBrains*
+/Source Code/Assets/[Ss]treamingAssets/aa/*
+
+# File editor dan IDE
+.vs/
+.vscode/
+.idea/
+.gradle/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Hasil build. APK dan trailer diunggah lewat GitHub Releases, bukan di repositori.
+*.apk
+*.aab
+*.unitypackage
+/*.mp4

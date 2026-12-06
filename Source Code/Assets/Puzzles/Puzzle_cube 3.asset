@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ac478c65e1ca560a0a9d3b6537348c2, type: 3}
+  m_Name: Puzzle_cube 3
+  m_EditorClassIdentifier: 
+  puzzleId: cube_4
+  displayName: Kotak
+  verb: Periksa
+  kind: 6
+  title: Jigsaw
+  instruction: Susun kepingan gambar.
+  hint: 
+  code: 
+  allowLetters: 0
+  clueText: 
+  clueImage: {fileID: 0}
+  sequence: []
+  sequenceShowNumbers: 1
+  clockHour: 3
+  clockMinute: 0
+  radioTarget: 104.5
+  radioMin: 87.5
+  radioMax: 108
+  radioTolerance: 0.1
+  radioStaticClip: {fileID: 0}
+  radioSignalClip: {fileID: 0}
+  radioSolvedClip: {fileID: 0}
+  radioVolume: 0.85
+  wireColors:
+  - {r: 0.9, g: 0.2, b: 0.2, a: 1}
+  - {r: 0.2, g: 0.45, b: 0.95, a: 1}
+  - {r: 0.95, g: 0.8, b: 0.2, a: 1}
+  - {r: 0.25, g: 0.8, b: 0.35, a: 1}
+  wireDifficulty: 1
+  wireLabels: []
+  circuitSize: 4
+  circuitBulbs: 1
+  jigsawImage: {fileID: 2800000, guid: 5175592cd6cbf5548b3029e5c4351352, type: 3}
+  jigsawGrid: 3
+  requirement:
+    flags: []
+    items:
+    - {fileID: 11400000, guid: 76b6a994e7ef38144abc8d4bf91b399e, type: 2}
+    consumeItems: 1
+    lockedMessage: Kamu butuh kepingan 4/4 untuk membuka
+  reward:
+    items:
+    - {fileID: 11400000, guid: b978fee5bc32a2543b4886436ca325c2, type: 2}
+    flags: []
+    dialog:
+    - speaker: Arthur
+      text: "\rDua puluh enam April. Hari kita dilantik. Kau menyimpannya sampai
+        akhir."
+      portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+    objective: 
+    clip: {fileID: 0}
+    endsGame: 0
+  alreadySolvedMessage: Sudah selesai.

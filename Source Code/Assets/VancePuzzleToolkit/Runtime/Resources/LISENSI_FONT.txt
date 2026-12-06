@@ -1,0 +1,16 @@
+Font VanceSerif.ttf dan VanceSerifBold.ttf adalah DejaVu Serif
+(https://dejavu-fonts.github.io/), diganti namanya agar tidak bentrok
+dengan font lain di project Anda.
+
+DejaVu Fonts - Lisensi bebas (Bitstream Vera Fonts Copyright)
+
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+Bitstream Vera is a trademark of Bitstream, Inc.
+Copyright (c) 2006 by Tavmjong Bah. All Rights Reserved.
+
+Font-font ini boleh dipakai, digandakan, diubah, dan disebarkan,
+termasuk di dalam game komersial, selama pemberitahuan hak cipta di
+atas ikut disertakan. Nama "Bitstream Vera" dan "Tavmjong Bah" tidak
+boleh dipakai untuk mempromosikan karya turunan tanpa izin.
+
+Teks lisensi lengkap: https://dejavu-fonts.github.io/License.html

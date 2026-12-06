@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d437bef44917fc11801072bac39f664, type: 3}
+  m_Name: recipe 2of4
+  m_EditorClassIdentifier: 
+  itemA: {fileID: 11400000, guid: f5bbdcd344df7e24db9024a6e1946637, type: 2}
+  itemB: {fileID: 11400000, guid: f8e2765ff5002574f80a706ce2af05ef, type: 2}
+  result: {fileID: 11400000, guid: c0d78af79a0da034fac7bf9a60f0d824, type: 2}
+  consumeInputs: 1
+  message: Kedua item berhasil digabungkan.

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ac478c65e1ca560a0a9d3b6537348c2, type: 3}
+  m_Name: Puzzle_cube 2
+  m_EditorClassIdentifier: 
+  puzzleId: cube_3
+  displayName: Cube
+  verb: Periksa
+  kind: 0
+  title: CUBE
+  instruction: Masukkan kode.
+  hint: 
+  code: 0812
+  allowLetters: 0
+  clueText: 
+  clueImage: {fileID: 0}
+  sequence: []
+  sequenceShowNumbers: 1
+  clockHour: 3
+  clockMinute: 0
+  radioTarget: 104.5
+  radioMin: 87.5
+  radioMax: 108
+  radioTolerance: 0.1
+  wireColors:
+  - {r: 0.9, g: 0.2, b: 0.2, a: 1}
+  - {r: 0.2, g: 0.45, b: 0.95, a: 1}
+  - {r: 0.95, g: 0.8, b: 0.2, a: 1}
+  - {r: 0.25, g: 0.8, b: 0.35, a: 1}
+  wireDifficulty: 1
+  wireLabels: []
+  circuitSize: 4
+  circuitBulbs: 1
+  jigsawImage: {fileID: 0}
+  jigsawGrid: 2
+  requirement:
+    flags: []
+    items:
+    - {fileID: 11400000, guid: 7755e2b2fee44d34aa02dc94333c816a, type: 2}
+    consumeItems: 0
+    lockedMessage: Belum bisa dibuka sekarang.
+  reward:
+    items: []
+    flags: []
+    dialog: []
+    objective: 
+    clip: {fileID: 0}
+    endsGame: 1
+  alreadySolvedMessage: lorem ipsum dolor sit amet, terimakasih sudah bermain
