@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f9218e28bb14f722dbfeb94a197c6cc, type: 3}
+  m_Name: PuzzleSettings
+  m_EditorClassIdentifier: 
+  gameTitle: VANCE
+  gameSubtitle: Pieces From the Past
+  aboutText: 'Vance: Pieces From the Past
+
+
+    Game teka-teki escape room naratif.
+    Pemain berperan sebagai Arthur Vance yang menyelidiki kematian saudaranya di
+    dalam sebuah mansion tua.
+
+
+    Cara bermain:
+
+    - Joystick kiri untuk berjalan
+
+    -
+    Usap layar untuk melihat sekeliling
+
+    - Ketuk tombol yang muncul untuk berinteraksi
+
+    -
+    Tombol SENTER untuk menyalakan senter
+
+
+    Dibuat sebagai tugas akhir.'
+  startObjective: 
+  prologue:
+  - speaker: Jeffrey
+    text: "\rVance, kau yakin soal alamat itu? Blackwood Manor sudah kosong dua puluh
+      tahun."
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: "\rPetunjuknya sampai ke mejaku pagi ini. Tulisan tangan Hale."
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: Jeffrey
+    text: Hale hilang tiga minggu lalu. Jangan masuk sendirian.
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: 
+    text: '*Suara Bantingan Pintu, Pintu Terkunci*'
+    portrait: {fileID: 0}
+  - speaker: Varell
+    text: Selamat datang, Detektif. Rekanmu menghabiskan malam terakhirnya di rumah
+      ini.
+    portrait: {fileID: 21300000, guid: 0da173d79f9d2b946a96ac0128801e3b, type: 3}
+  - speaker: Varell
+    text: Dia sempat menyembunyikan sesuatu. Kalau kau bisa keluar sebelum aku kembali,
+      silakan ambil.
+    portrait: {fileID: 21300000, guid: 0da173d79f9d2b946a96ac0128801e3b, type: 3}
+  - speaker: 
+    text: Cari jalan keluar dari Blackwood Manor.
+    portrait: {fileID: 0}
+  epilogue:
+  - speaker: 
+    text: Arthur Vance keluar menemui Jeffrey
+    portrait: {fileID: 0}
+  - speaker: 
+    text: Pintu terbuka. Hujan sudah berhenti.
+    portrait: {fileID: 0}
+  - speaker: 
+    text: Arthur mengangkat telepon dari Jeffrey.
+    portrait: {fileID: 0}
+  - speaker: Jeffrey
+    text: Vance! Kau di mana?!
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: Blackwood. Bawa semua orang ke sini. Aku pegang berkasnya.
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: Jeffrey
+    text: "\rHale?"
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: Dia.... Sudah.....
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: Jeffrey
+    text: Apakah kau sudah membawa semua buktinya Vance?
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: Sudah, aku sudah bawa semua bukti yang diperlukan untuk melaporkan varell.
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: 
+    text: '*Beberapa hari kemudian, Varell telah ditangkap oleh pihak kepolisian
+      dan dinyatakan bersalah.*'
+    portrait: {fileID: 0}
+  endText: Varell tertangkap. Kebenaran yang tersembunyi di Blackwood Manor akhirnya
+    terungkap.
+  goodEndingMinutes: 20
+  goodEndingTitle: GOOD ENDING
+  badEndingTitle: BAD ENDING
+  badEpilogue:
+  - speaker: 
+    text: Pintu utama Blackwood Manor akhirnya terbuka. Langit di luar sudah mulai
+      terang.
+    portrait: {fileID: 0}
+  - speaker: Arthur
+    text: Sudah pagi... Berapa lama aku terjebak di dalam sana?
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: 
+    text: Sebuah mobil berhenti di depan gerbang. Jeffrey turun dengan tergesa-gesa.
+    portrait: {fileID: 0}
+  - speaker: Jeffrey
+    text: Arthur! Syukurlah kau masih hidup. Kami kehilangan kontak denganmu sejak
+      semalam.
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: Jeffrey, semua buktinya ada padaku. Rekaman CCTV, dokumen, semuanya. Varell
+      harus ditangkap sekarang.
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: Jeffrey
+    text: Tim kami sudah menggerebek tempat persembunyiannya sejam yang lalu. Kosong.
+      Dia sudah pergi.
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: 
+    text: (Ponsel di saku Arthur bergetar. Nomor tidak dikenal.)
+    portrait: {fileID: 0}
+  - speaker: Varell
+    text: Selamat, Detektif Arthur. Kau berhasil keluar. Sayang sekali, kau terlalu
+      lambat.
+    portrait: {fileID: 21300000, guid: 0da173d79f9d2b946a96ac0128801e3b, type: 3}
+  - speaker: Arthur
+    text: Varell. Kau tidak bisa lari selamanya. Semua kejahatanmu sudah ada di tanganku.
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  - speaker: Varell
+    text: Bukti hanya berguna kalau orangnya bisa ditangkap. Saat berkas itu sampai
+      di meja polisi, aku sudah jauh dari negeri ini.
+    portrait: {fileID: 21300000, guid: 0da173d79f9d2b946a96ac0128801e3b, type: 3}
+  - speaker: Varell
+    text: Rekanmu juga terlambat waktu itu. Ternyata kalian berdua sama saja.
+    portrait: {fileID: 21300000, guid: 0da173d79f9d2b946a96ac0128801e3b, type: 3}
+  - speaker: 
+    text: (Sambungan terputus.)
+    portrait: {fileID: 0}
+  - speaker: Jeffrey
+    text: Kita akan menemukannya, Arthur. Cepat atau lambat.
+    portrait: {fileID: 21300000, guid: 5db6564afdc263048b30ca8b2800eece, type: 3}
+  - speaker: Arthur
+    text: Seharusnya aku lebih cepat. Kasus ini belum selesai.
+    portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+  badEndText: Arthur berhasil keluar membawa semua bukti, tetapi Varell sudah lebih
+    dulu menghilang. Kasus ini belum tertutup
+  showGoodEndingHint: 1
+  goodEndingTrack: 
+  badEndingTrack: 
+  gallery:
+  - title: Bukti 001
+    image: {fileID: 21300000, guid: e71c3faed4fc81e4c9991060c9b11f5b, type: 3}
+    caption: 
+  - title: Bukti 002
+    image: {fileID: 21300000, guid: 539725c96972ec640bf25e0f3f1417a0, type: 3}
+    caption: 
+  - title: Bukti 003
+    image: {fileID: 21300000, guid: 5175592cd6cbf5548b3029e5c4351352, type: 3}
+    caption: 
+  - title: Bukti 004
+    image: {fileID: 21300000, guid: 539725c96972ec640bf25e0f3f1417a0, type: 3}
+    caption: 
+  - title: Bukti 005
+    image: {fileID: 21300000, guid: f7210b724565339439f2ad928e39c9db, type: 3}
+    caption: 
+  - title: Bukti 006
+    image: {fileID: 21300000, guid: db0e1ba0e3cbb7249a2e6763173bbf83, type: 3}
+    caption: 
+  - title: Bukti 007
+    image: {fileID: 21300000, guid: ea6cfafc34d48004bb30ea5d79d79c76, type: 3}
+    caption: 
+  - title: Bukti 008
+    image: {fileID: 21300000, guid: c2b8c83b32085b14b87471a149dadb5b, type: 3}
+    caption: 
+  galleryAlwaysOpen: 1
+  items:
+  - {fileID: 11400000, guid: c0d78af79a0da034fac7bf9a60f0d824, type: 2}
+  - {fileID: 11400000, guid: a0c2f85ab204c7b439193fe8dcd05c49, type: 2}
+  - {fileID: 11400000, guid: 76b6a994e7ef38144abc8d4bf91b399e, type: 2}
+  - {fileID: 11400000, guid: c1cf0dd9aae353349967a599541fbb83, type: 2}
+  - {fileID: 11400000, guid: 58ad48f33db233641932349d31332e5c, type: 2}
+  - {fileID: 11400000, guid: 486ae1da731a29140978b41e52f87730, type: 2}
+  - {fileID: 11400000, guid: 7755e2b2fee44d34aa02dc94333c816a, type: 2}
+  - {fileID: 11400000, guid: dc62da3686254a141862502dcb2dd316, type: 2}
+  - {fileID: 11400000, guid: e688fac58f3cca44aadb2a80f3599899, type: 2}
+  - {fileID: 11400000, guid: 3281ced6b20e19b4c818a5b7f71244a7, type: 2}
+  - {fileID: 11400000, guid: ee8f5d88294168e48981cf45583ed8ad, type: 2}
+  - {fileID: 11400000, guid: 580f1dd51cdad7c42afa5e111df1a404, type: 2}
+  - {fileID: 11400000, guid: b978fee5bc32a2543b4886436ca325c2, type: 2}
+  - {fileID: 11400000, guid: 734fe39bde6aef642ae845d9bc525bcb, type: 2}
+  - {fileID: 11400000, guid: bb9410c08e475e14b8dedfec543f7789, type: 2}
+  - {fileID: 11400000, guid: e75cb6d5c5a50584897c429b7101f82a, type: 2}
+  - {fileID: 11400000, guid: a33b06cdd4d148d41a86bc25fa1fa0d0, type: 2}
+  - {fileID: 11400000, guid: 1943e88e12cbb0b45ab086520e63dd8c, type: 2}
+  - {fileID: 11400000, guid: 4587bae513cead840b9a8cb0c613d9d6, type: 2}
+  - {fileID: 11400000, guid: 85f04250f4bff914aaa40d58ac7760cf, type: 2}
+  - {fileID: 11400000, guid: 9a2d7e1ff0f53934bac11219384c45ed, type: 2}
+  - {fileID: 11400000, guid: 08090a17eca246849801b895a4444503, type: 2}
+  - {fileID: 11400000, guid: db58396d7098d4345999e8ffe98d62c8, type: 2}
+  - {fileID: 11400000, guid: 1e1e481356a19584bbb5d544a845f198, type: 2}
+  - {fileID: 11400000, guid: a2e4b51c14ca3eb4988e54fe7c4336bb, type: 2}
+  - {fileID: 11400000, guid: f5bbdcd344df7e24db9024a6e1946637, type: 2}
+  - {fileID: 11400000, guid: f8e2765ff5002574f80a706ce2af05ef, type: 2}
+  - {fileID: 11400000, guid: 1c457ee221ce61b42afbd10bdf26f133, type: 2}
+  - {fileID: 11400000, guid: db290b1caaa6117429f3e81824f8e52c, type: 2}
+  recipes:
+  - {fileID: 11400000, guid: 4ee7d283f30437e43a4705ba1b95d2ab, type: 2}
+  - {fileID: 11400000, guid: 1b2ca9ceb6d021640ad217092b13a26e, type: 2}
+  - {fileID: 11400000, guid: 03938b03b1f7691458654b3467212a00, type: 2}
+  - {fileID: 11400000, guid: d63670ef12200a94f82fe046b790ead3, type: 2}
+  - {fileID: 11400000, guid: 38c13f75bb2b78942869eab161ee5e0f, type: 2}
+  font: {fileID: 0}

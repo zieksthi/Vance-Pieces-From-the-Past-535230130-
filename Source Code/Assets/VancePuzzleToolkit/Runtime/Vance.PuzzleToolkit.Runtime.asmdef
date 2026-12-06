@@ -1,0 +1,14 @@
+{
+  "name": "Vance.PuzzleToolkit.Runtime",
+  "rootNamespace": "Vance.PuzzleToolkit",
+  "references": [ "UnityEngine.UI" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

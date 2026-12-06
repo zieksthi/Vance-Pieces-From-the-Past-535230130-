@@ -1,0 +1,11 @@
+{
+  "name": "com.untar.vance.puzzletoolkit",
+  "version": "2.5.0",
+  "displayName": "Vance Puzzle Toolkit",
+  "description": "Toolkit puzzle escape room untuk Unity: 7 jenis puzzle (keypad, urutan, jam, radio, kabel, jigsaw, item), inventory + gabung item, dialog, save, dan editor tool (preset 11 puzzle proposal + simulator alur).",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "keywords": [ "puzzle", "escape room", "vance" ]
+}

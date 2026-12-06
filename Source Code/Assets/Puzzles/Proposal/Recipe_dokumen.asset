@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d437bef44917fc11801072bac39f664, type: 3}
+  m_Name: Recipe_dokumen
+  m_EditorClassIdentifier: 
+  itemA: {fileID: 11400000, guid: e688fac58f3cca44aadb2a80f3599899, type: 2}
+  itemB: {fileID: 11400000, guid: 3281ced6b20e19b4c818a5b7f71244a7, type: 2}
+  result: {fileID: 11400000, guid: a33b06cdd4d148d41a86bc25fa1fa0d0, type: 2}
+  consumeInputs: 1
+  message: Kedua sobekan cocok! Dokumen kini utuh dan bisa dibaca.

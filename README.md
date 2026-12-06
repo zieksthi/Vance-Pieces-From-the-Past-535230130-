@@ -13,7 +13,7 @@ Perancangan Game Escape Room 3D Narrative "Vance: Pieces From the Past" Pada Pla
 | **Universitas** | Universitas Tarumanagara |
 | **Fakultas** | Fakultas Teknologi Informasi |
 | **Program Studi** | Teknik Informatika |
-| **Dosen Pembimbing** | Bapak Darius Andana Haris, S.Kom., M.TI. (Pembimbing I)<br>Ibu Ir. Jeanny Pragantha, M.Eng. (Pembimbing II) |
+| **Dosen Pembimbing** | Ibu Ir. Jeanny Pragantha, M.Eng. (Pembimbing I)<br>Bapak Darius Andana Haris, S.Kom., M.TI. (Pembimbing II) |
 
 ---
 
@@ -55,9 +55,9 @@ Untuk melarikan diri, pemain harus menjelajahi setiap ruangan, mulai dari Baseme
 
 ### Aplikasi Game (APK)
 
-File aplikasi game yang siap dimainkan tersedia di:
+File aplikasi game yang siap dimainkan tersedia di halaman Releases:
 
-[link]
+[Download APK Vance: Pieces From the Past](https://github.com/zieksthi/Vance-Pieces-From-the-Past-535230130-/releases/latest)
 
 Cara memasang:
 
@@ -86,21 +86,40 @@ Langkah:
 
 1. Clone repository ini:
    ```
-   git clone [link]
+   git clone https://github.com/zieksthi/Vance-Pieces-From-the-Past-535230130-.git
    ```
-2. Buka folder project melalui Unity Hub.
-3. Buka scene [nama scene] dari folder `Assets/Scenes/`.
-4. Tekan **Play**.
+2. Buka Unity Hub, pilih **Add > Add project from disk**, lalu pilih folder `Source Code` di dalam repository ini.
+3. Tunggu Unity selesai mengimpor project. Proses pertama memakan waktu lebih lama karena folder `Library` dibuat ulang.
+4. Buka scene utama game dari jendela Project, lalu tekan **Play**.
 
 Untuk membuat APK, buka **File > Build Settings**, pilih **Android**, lalu tekan **Build**.
 
 ---
 
+## Manual Book
+
+Panduan bermain tersedia di repository ini:
+
+[Manual Book Vance: Pieces From the Past](Manual%20book.pdf)
+
+---
+
 ## Trailer
 
-Trailer game dapat dilihat di:
+Trailer game tersedia di halaman Releases:
 
-[link]
+[Tonton Trailer Vance: Pieces From the Past](https://github.com/zieksthi/Vance-Pieces-From-the-Past-535230130-/releases/latest)
+
+---
+
+## Struktur Repository
+
+| Isi | Keterangan |
+|---|---|
+| `Source Code/` | Project Unity: folder `Assets`, `Packages`, dan `ProjectSettings` |
+| `Manual book.pdf` | Panduan bermain |
+| `README.md` | Dokumen ini |
+| Releases | File aplikasi (APK) dan trailer game |
 
 ---
 
@@ -121,11 +140,15 @@ Trailer game dapat dilihat di:
 
 ## Aset Eksternal
 
-| Aset | Fungsi |
-|---|---|
-| [nama aset] | [fungsi, misalnya model lingkungan] |
-| [nama aset] | [fungsi, misalnya model karakter] |
-| [nama aset] | [fungsi, misalnya musik latar dan efek suara] |
+| Aset | Pembuat | Sumber dan Lisensi | Fungsi |
+|---|---|---|---|
+| [Detective (Mafia) PBR Game Ready](https://sketchfab.com/3d-models/detective-mafia-pbr-game-ready-4e5abd7f5bfc4be383a70c02a1bacec6) | lidiom4ri4 | Sketchfab, royalty free | Model karakter NPC Jeffrey |
+| [Male Character in Suit](https://sketchfab.com/3d-models/male-character-in-suit-14d3dd2000cf46cca34a4f5fc621ce74) | sthaarpit | Sketchfab, CC Attribution 4.0 | Model karakter NPC Varell |
+| [Detective mature woman](https://sketchfab.com/3d-models/detective-mature-woman-b48b6d4cfd03474ba26e3b53f22eed88) | Lucid Dreams (lucid_dreams_visuals) | Sketchfab, royalty free | Model karakter NPC Hale |
+| [Horror Background Music](https://pixabay.com/music/orchestral-horror-background-music-589201/) | MondaMusic | Pixabay Content License | Musik latar saat bermain |
+| [Scary Horror Music - Horror](https://pixabay.com/music/horror-scene-scary-horror-music-horror-576247/) | APALONBeats | Pixabay Content License | Musik latar Main Menu |
+| [Radio hiss](https://pixabay.com/music/instrumental-radio-hiss-558853/) | Alex_pd | Pixabay Content License | Efek suara desis radio |
+| [Ancient Basement](https://pixabay.com/music/mystery-ancient-basement-136671/) | Tim Kulig ([timkulig.com](https://timkulig.com)) | Pixabay Content License | Musik latar Basement dan Attic |
 
 Seluruh aset pihak ketiga digunakan untuk kepentingan akademis dan tetap mengikuti ketentuan lisensi dari masing-masing pembuatnya.
 

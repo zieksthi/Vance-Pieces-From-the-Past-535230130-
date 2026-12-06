@@ -1,0 +1,14 @@
+{
+  "name": "Vance.PuzzleToolkit.Editor",
+  "rootNamespace": "Vance.PuzzleToolkit.EditorTools",
+  "references": [ "Vance.PuzzleToolkit.Runtime" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

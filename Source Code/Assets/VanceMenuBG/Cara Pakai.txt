@@ -1,0 +1,28 @@
+WALLPAPER BERGERAK UNTUK MENU UTAMA - Vance: Pieces From the Past
+
+Isi:
+  Menu_Wallpaper_Merah.png   merah marun
+  Menu_Wallpaper_Hijau.png   hijau tua
+
+Ukuran 1024 x 1024, bisa disambung ke segala arah (seamless),
+jadi bisa digeser terus-menerus tanpa terlihat garis sambungan.
+
+Ini BUKAN file video. Toolkit menggeser teksturnya pelan-pelan,
+jadi hampir tidak membebani HP dan tidak menambah ukuran APK.
+
+CARA MEMASANG
+
+1. Salin salah satu file PNG ke folder Assets di project Unity Anda.
+2. Klik file itu di Project. Di Inspector pastikan:
+      Wrap Mode = Repeat        <-- WAJIB, kalau tidak gerakannya patah
+      Max Size  = 1024
+   lalu tekan Apply.
+3. Buka Vance > 7. Menu & Tampilan.
+4. Seret file tadi ke kolom "Gambar latar".
+5. Atur tiga slider di bawahnya:
+      Kecerahan latar   seberapa terang gambarnya
+      Jumlah ulangan    makin besar, motifnya makin kecil dan rapat
+      Kecepatan geser   positif ke kanan, negatif ke kiri, 0 diam
+
+Kalau kolom Gambar latar dikosongkan, menu tetap jalan
+dengan latar gelap polos berpendar hangat.

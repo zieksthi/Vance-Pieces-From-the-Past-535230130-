@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ac478c65e1ca560a0a9d3b6537348c2, type: 3}
+  m_Name: Puzzle_puzzlevinyl
+  m_EditorClassIdentifier: 
+  puzzleId: puzzlevinyl
+  displayName: Vinyl
+  verb: Periksa
+  kind: 1
+  title: Vinyl
+  instruction: Susun urutan yang benar.
+  hint: 
+  code: 1234
+  allowLetters: 0
+  clueText: 
+  clueImage: {fileID: 0}
+  sequence:
+  - label: '-'
+    image: {fileID: 21300000, guid: adbf49fcdd682d14ba13b626fcceb217, type: 3}
+    color: {r: 0.85, g: 0.25, b: 0.25, a: 1}
+  - label: '-'
+    image: {fileID: 21300000, guid: fe79945f1db97754b85c6fd417903baa, type: 3}
+    color: {r: 0.25, g: 0.45, b: 0.9, a: 1}
+  - label: '-'
+    image: {fileID: 21300000, guid: 60c256c8fb4721945bc5b2e60d4c4593, type: 3}
+    color: {r: 0.9, g: 0.8, b: 0.25, a: 1}
+  - label: '-'
+    image: {fileID: 21300000, guid: 56b66a3674cdfcb4fa8f77ba502f8aac, type: 3}
+    color: {r: 0.3, g: 0.75, b: 0.4, a: 1}
+  - label: '-'
+    image: {fileID: 21300000, guid: 86169adaf91e92542a65c7d04f11760c, type: 3}
+    color: {r: 0.905696, g: 0.93207544, b: 0.91166, a: 1}
+  sequenceShowNumbers: 0
+  clockHour: 3
+  clockMinute: 0
+  radioTarget: 104.5
+  radioMin: 87.5
+  radioMax: 108
+  radioTolerance: 0.1
+  radioStaticClip: {fileID: 0}
+  radioSignalClip: {fileID: 0}
+  radioSolvedClip: {fileID: 0}
+  radioVolume: 0.85
+  wireColors:
+  - {r: 0.9, g: 0.2, b: 0.2, a: 1}
+  - {r: 0.2, g: 0.45, b: 0.95, a: 1}
+  - {r: 0.95, g: 0.8, b: 0.2, a: 1}
+  - {r: 0.25, g: 0.8, b: 0.35, a: 1}
+  wireDifficulty: 1
+  wireLabels: []
+  circuitSize: 4
+  circuitBulbs: 1
+  jigsawImage: {fileID: 0}
+  jigsawGrid: 2
+  requirement:
+    flags: []
+    items: []
+    consumeItems: 0
+    lockedMessage: Belum bisa dibuka sekarang.
+  reward:
+    items:
+    - {fileID: 11400000, guid: e75cb6d5c5a50584897c429b7101f82a, type: 2}
+    flags: []
+    dialog:
+    - speaker: Arthur
+      text: Koleksi Varell. Semuanya tersusun rapi, kecuali yang ini.
+      portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+    - speaker: Arthur
+      text: Kunci apa ini?
+      portrait: {fileID: 21300000, guid: 4d63a2185b2adcd4891d237990272a8e, type: 3}
+    objective: 
+    clip: {fileID: 0}
+    endsGame: 0
+  alreadySolvedMessage: Sudah selesai.
